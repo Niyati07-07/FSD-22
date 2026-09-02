@@ -1,0 +1,45 @@
+.header{
+  width:100vw;
+  height:10vh;
+  background-color: black;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  font-size: 30px;
+
+}
+.bookstore{
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}
+
+.navbar{
+  width:100vw;
+  height:4vh;
+  background-color: maroon;
+  text-decoration: none;
+  color: white;
+  justify-content:space-evenly;
+  display: flex;
+  font-size:25px;
+
+ 
+}
+
+.home{
+  width:100vw;
+  height:84vh;
+}
+
+.footer{
+  width:100vw;
+  height:6vh;
+  background-color: black;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+
+}
